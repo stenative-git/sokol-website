@@ -5,6 +5,20 @@
     flex-flow: column nowrap;
     row-gap: 50px;
     width: calc(100% - 327px);
+    color: var(--color-dark-blue);
+    user-select: none;
+}
+
+h1, h2 {
+    color: var(--color-dark-blue);
+}
+
+h1 {
+    font: var(--font-h1);
+}
+
+h2 {
+    font: var(--font-h2);
 }
 
 #home-header, #hh-balance, #hhb-value, #hh-region {
@@ -22,6 +36,22 @@
 
 #hh-balance, #hh-region {
     column-gap: 10px;
+}
+
+#hhb-text {
+    font: var(--font-account);
+}
+
+#hhb-currency {
+    font: var(--font-currency);
+}
+
+#hhb-number {
+    font: var(--font-number);
+}
+
+#hhr-name {
+    font: var(--font-descriptor-2);
 }
 
 #ha-container {
@@ -47,6 +77,22 @@
     row-gap: 12px;
 }
 
+#hacr-title, #hacr-type {
+    color: var(--color-gray-0);
+}
+
+#hacr-title {
+    font: var(--font-mon-med-16);
+}
+
+#hacr-value {
+    font: var(--font-mon-med-18);
+}
+
+#hacr-type {
+    font: var(--font-descriptor-3);
+}
+
 
 
 #contacts {
@@ -67,6 +113,15 @@
 .contact {
     column-gap: 14px;
     align-items: center;
+}
+
+.cr-key {
+    font: var(--font-menu);
+}
+
+.cr-value {
+    font: var(--font-account);
+    color: var(--color-gray-0);
 }
 
 
@@ -109,4 +164,27 @@
     background-color: var(--color-elefant-bow);
     outline: 1px solid var(--color-gray-3);
     border-radius: 16px;
+}
+
+
+.ed-group, .document {
+    display: flex;
+    flex-flow: column nowrap;
+    row-gap: 8px;
+}
+
+.el-data {
+    display: flex;
+    flex-flow: column nowrap;
+    row-gap: 18px;
+}
+
+.edg-key, .document-key {
+    font: var(--font-mon-med-16);
+    color: var(--color-gray-0);
+}
+
+.edg-value, .document-value {
+    font: var(--font-mon-med-16);
+    color: var(--color-dark-blue);
 }

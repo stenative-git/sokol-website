@@ -6,9 +6,20 @@
     --font-menu: 600 18px "Montserrat", sans-serif;
     --font-account: 400 18px "Montserrat", sans-serif;
 
+    --font-h1: 600 48px "Montserrat", sans-serif;
+    --font-h2: 600 28px "Montserrat", sans-serif;
+
+    --font-currency: 500 20px "Montserrat", sans-serif;
+    --font-number: 600 20px "Montserrat", sans-serif;
+    --font-descriptor-2: 600 20px "Montserrat", sans-serif;
+    --font-descriptor-3: 500 12px "Montserrat", sans-serif;
+    --font-mon-med-16: 500 16px "Montserrat", sans-serif;
+    --font-mon-med-18: 500 18px "Montserrat", sans-serif;
+
     --color-dark-blue: #032541;
     --color-cherry-red: #AF282F;
     --color-elefant-bow: #F9F9F9;
+    --color-gray-0: #909090;
     --color-gray-1: #F5F5F5;
     --color-gray-2: #EBEBEB;
     --color-gray-3: #E9E9E9;
