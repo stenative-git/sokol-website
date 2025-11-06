@@ -10,6 +10,7 @@ html {
 
 body {
     width: 100%;
+    background-color: var(--color-gray-1);
 }
 
 a {
@@ -25,6 +26,10 @@ a {
     flex-flow: column nowrap;
     justify-content: space-between;
     user-select: none;
+    float: left;
+    position: fixed;
+    top: 0;
+    left: 0;
 }
 
 #navbar-logo {
@@ -71,8 +76,25 @@ a {
 
 #navbar-account {
     display: flex;
-    flex-flow: row nowrap:
+    flex-flow: row nowrap;
     column-gap: 15px;
     align-items: center;
+}
 
+#na-photo {
+    width: 60px;
+    height: 60px;
+}
+
+#na-name {
+    font: var(--font-account);
+    display: flex;
+    flex-flow: row nowrap;
+    column-gap: 10px;
+    align-items: center;
+}
+
+#na-name-arrow {
+    width: 14px;
+    height: 8px;
 }

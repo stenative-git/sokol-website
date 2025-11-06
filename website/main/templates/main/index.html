@@ -8,6 +8,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="stylesheet" href="{% static 'main/css/main.css' %}">
     <link rel="stylesheet" href="{% static 'main/css/presets.css' %}">
+    <link rel="stylesheet" href="{% static 'main/css/home.css' %}">
     <title>Личный кабинет</title>
 </head>
 <body>
@@ -23,7 +24,111 @@
         <div id="navbar-footer">
             <div id="navbar-account">
                 <div id="na-photo"><img src="{% static 'main/images/account-photo.png' %}" alt=""></div>
-                <div id="na-name">Иванов Иван</div>
+                <div id="na-name">Иванов Иван<img src="{% static 'main/images/arrow-down.png' %}" alt="" id="na-name-arrow"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="home">
+        <div id="home-header">
+            <div id="hh-balance">
+                <div id="hhb-text">Баланс</div>
+                <div id="hhb-currency">₽</div>
+                <div id="hhb-number">22,000.00</div>
+            </div>
+            <div id="hh-region">
+                <img src="{% static 'main/images/location_on.png' %}" alt=""><div id="hhr-name">Москва, Московская область</div>
+            </div>
+            <div id="hh-notifications"><img src="{% static 'main/images/notifications_unread.png' %}" alt=""></div>
+        </div>
+
+        <div id="home-account">
+            <h1>Главная</h1>
+            <div id="ha-container">
+                <div id="hac-left"><img src="{% static 'main/images/account-photo-max.png' %}" alt=""></div>
+                <div id="hac-right">
+                    <div id="hacr-title">ФИО</div>
+                    <div id="hacr-value">Иванов Иван Иванович</div>
+                    <div id="hacr-type">Спортсмен</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="contacts">
+            <h1>Контакты</h1>
+            <div id="contacts-container">
+                <div class="contact">
+                    <div class="contact-icon"><img src="{% static 'main/images/call.png' %}" alt=""></div>
+                    <div class="contact-right">
+                        <div class="cr-key">Телефон</div>
+                        <div class="cr-value">+7 932 415-00-79</div>
+                    </div>
+                </div>
+                <div class="contact">
+                    <div class="contact-icon"><img src="{% static 'main/images/alternate_email.png' %}" alt=""></div>
+                    <div class="contact-right">
+                        <div class="cr-key">Почта</div>
+                        <div class="cr-value">ivanov@yandex.ru</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="data">
+            <h1>Данные</h1>
+            <div id="data-container">
+                <div class="el-data">
+                    <div class="ed-group">
+                        <div class="edg-key">Дисциплины</div>
+                        <div class="edg-value">Кикбоксинг ММА Карате</div>
+                    </div>
+                    <div class="ed-group">
+                        <div class="edg-key">Клуб</div>
+                        <div class="edg-value">Не выбран</div>
+                    </div>
+                </div>
+                <div class="el-data">
+                    <div class="ed-group">
+                        <div class="edg-key">Вес</div>
+                        <div class="edg-value">79 кг</div>
+                    </div>
+                    <div class="ed-group">
+                        <div class="edg-key">Рост</div>
+                        <div class="edg-value">178 см</div>
+                    </div>
+                </div>
+                <div class="el-data">
+                    <div class="ed-group">
+                        <div class="edg-key">Разряды и звания</div>
+                        <div class="edg-value">Кандидат в мастера спорта</div>
+                    </div>
+                    <div class="ed-group">
+                        <div class="edg-key">Подтверждающий документ</div>
+                        <div class="edg-value">удостоверение.pdf</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="documents">
+            <h1>Документы</h1>
+            <div id="documents-container">
+                <div class="document">
+                    <div class="document-key">Медицинский осмотр</div>
+                    <div class="document-value">Справка о медосмотре.pdf</div>
+                </div>
+                <div class="document">
+                    <div class="document-key">Страхование жизни и здоровья</div>
+                    <div class="document-value">страховка.pdf</div>
+                </div>
+                <div class="document">
+                    <div class="document-key">Паспорт</div>
+                    <div class="document-value">скан_паспорта.pdf </div>
+                </div>
+                <div class="document">
+                    <div class="document-key">Медицинский осмотр</div>
+                    <div class="document-value">Справка о медосмотре.pdf</div>
+                </div>
             </div>
         </div>
     </div>
